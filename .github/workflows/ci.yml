@@ -64,7 +64,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: redhat-actions/podman-install@5b0fb16319979de14e2c7c2c1cc27c98f107ae52 # main
+      - uses: redhat-actions/podman-install@830746f86c2111dbaad86e1649de7fa164a0dfd2 # main
         with:
           github-token: ${{ github.token }}
 
