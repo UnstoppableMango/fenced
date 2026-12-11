@@ -94,6 +94,7 @@ Follow conventional commit format when possible:
   - Build and test with race detection
   - Docker container build (via Nix)
   - Git cleanliness check
+  - Hercules CI build of the flake's checks and packages
 - All CI checks must pass before merging
 
 ## Common Tasks
@@ -143,3 +144,8 @@ The GitHub Actions workflow (`.github/workflows/ci.yml`) runs:
 3. **Clean Job**
    - Verifies `make deps` doesn't cause git changes
    - Ensures reproducible builds
+
+4. **Nix Job**
+   - Calls unmango/ci's `nix-ci.yml`, which waits for Hercules CI to build the flake's checks and packages
+
+The `required` job passes once every other job does.
