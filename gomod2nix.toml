@@ -1210,8 +1210,8 @@ schema = 3
     hash = 'sha256-PweZ5kQviGS8bf12YHC4Fy07GaUhIoI9SBtv5WlQJ7Q='
 
   [mod.'github.com/klauspost/compress']
-    version = 'v1.20.1'
-    hash = 'sha256-saWVNlxTAS7/lNaGght51onyIDaAFV1Kx11g3+vPuX4='
+    version = 'v1.20.2'
+    hash = 'sha256-orccoWJf9iHg2y3NdiMDB90VLYXUk1GQwyJ9xz99jMs='
 
   [mod.'github.com/klauspost/cpuid/v2']
     version = 'v2.3.0'
